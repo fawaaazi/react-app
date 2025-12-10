@@ -1,0 +1,191 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'poppins', sans-serif;
+}
+
+nav{
+    height: 75px;
+    box-shadow: -4px 2px 5px gray;
+    text-align: center;
+}
+
+nav h1{
+    padding-top: 13px;
+}
+
+/* form{
+    width: fit-content;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+} */
+
+table{
+    border-collapse:collapse;
+    border: none;
+    margin: auto;
+    background-color: rgba(255, 255, 255, 0.87);
+    color: rgba(0, 0, 0, .65);
+    border-radius: 8px;
+}
+table thead th{
+    font-size: 20px;
+    font-weight: 900;
+}
+table tbody td , th{
+    /* border: 0.5px solid black; */
+    padding: 5px;
+}
+table tbody td h3{
+    font-size: 16px;
+}
+table tr, .day-field{
+    padding: 0;
+}
+
+.day-field input{
+    border: none;
+    width:100%;
+    height: 115%;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    /* background-color: #00b4d8; */
+    background-color: rgba(255, 255, 255, 0.07);
+}
+
+.day-field input:focus {
+  outline: none;
+  box-shadow: none;
+  border-color: inherit; 
+}
+
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="submit"]{
+    display: block;
+    width: 50%;
+    height: 50px;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: rgb(233, 92, 26);
+    transition: ease-out 0.4s;
+}
+
+input[type="submit"]:hover{
+    box-shadow: 5px 5px 10px black;
+    
+}
+
+input[type="submit"]:active{
+    transform: translateY(8px);
+    box-shadow: none;
+}
+
+
+
+
+#expense-container{
+    text-align:center ;
+    margin: auto;
+    margin-top: 150px;
+    border: 2px solid black;
+    border-radius: 4px;
+    padding: 20px;
+
+}
+
+h2{
+    margin-bottom:  20px; ;
+}
+
+#expense-container label{
+    font-size: 24px;
+    font-weight: 600;
+}
+
+#expense-container input[type="number"]{
+    width: 100%;
+    height: 35px;
+    margin: 5px 0 15px 0;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#mess-bill-table{
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+/* Update the form style to be flexible */
+form {
+    width: 95%; /* changed from fit-content */
+    max-width: 800px; /* limits width on big screens */
+    /* margin-top: 50px;
+    margin-bottom: 50px; */
+    margin: 50px auto ;
+}
+
+/* ... keep your existing table, input, nav styles ... */
+
+/* ADD THIS: A wrapper to allow tables to scroll sideways on phones */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto; /* Adds scrollbar if table is too big */
+    margin-bottom: 20px;
+    /* border: 1px solid #ddd; Optional: cleaner look */
+}
+
+/* Update Expense Container to be more flexible */
+#expense-container {
+    text-align: center;
+    margin: auto;
+    margin-top: 50px; /* Reduced from 150px for better mobile view */
+    border: 2px solid black;
+    border-radius: 4px;
+    padding: 20px;
+    width: 100%; /* Ensure it fits */
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 600px) {
+    nav h1 {
+        font-size: 1.5rem; /* Smaller header */
+    }
+
+    /* Make table text smaller so more fits */
+    table thead th {
+        font-size: 14px; 
+    }
+    
+    table tbody td h3 {
+        font-size: 14px;
+    }
+
+    /* Make buttons easier to tap */
+    input[type="submit"] {
+        width: 80%; /* Wider button for thumbs */
+    }
+
+    #expense-container label {
+        font-size: 18px;
+    }
+    
+    /* Reduce padding in table cells */
+    table tbody td, th {
+        padding: 8px 4px;
+    }
+}
